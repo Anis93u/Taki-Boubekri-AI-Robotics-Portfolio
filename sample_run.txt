@@ -1,0 +1,147 @@
+[SIM] Simulated PiDog ready
+  [ACTION] stand x1 (speed 70)
+  [LED] breath / cyan
+  [LED] breath / yellow
+  [ACTION] turn_right x2 (speed 80)
+  [SOUND] single_bark_2
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [ACTION] pant x2 (speed 50)
+  [HEAD] [[21, 0, -8]]
+  [ACTION] wag_tail x3 (speed 50)
+  [ACTION] wag_tail x3 (speed 50)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_right x3 (speed 90)
+  [HEAD] [[40, 0, 0]]
+  [LED] breath / yellow
+  [ACTION] turn_right x2 (speed 80)
+  [SOUND] single_bark_2
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_left x3 (speed 90)
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_left x3 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [HEAD] [[38, 0, -7]]
+  [LED] breath / yellow
+  [ACTION] turn_left x2 (speed 80)
+  [SOUND] single_bark_2
+  [ACTION] wag_tail x3 (speed 50)
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_right x3 (speed 90)
+  [ACTION] wag_tail x3 (speed 50)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [ACTION] wag_tail x3 (speed 50)
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_right x3 (speed 90)
+  [ACTION] wag_tail x3 (speed 50)
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_right x3 (speed 90)
+  [ACTION] forward x2 (speed 70)
+  [LED] breath / yellow
+  [ACTION] turn_right x2 (speed 80)
+  [SOUND] single_bark_2
+  [HEAD] [[6, 0, 9]]
+  [HEAD] [[14, 0, -4]]
+  [ACTION] wag_tail x3 (speed 50)
+  [HEAD] [[-38, 0, 2]]
+  [HEAD] [[11, 0, -9]]
+  [LED] breath / yellow
+  [ACTION] turn_left x2 (speed 80)
+  [SOUND] single_bark_2
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [HEAD] [[-26, 0, 9]]
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_left x3 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [HEAD] [[26, 0, -4]]
+  [LED] breath / yellow
+  [ACTION] turn_left x2 (speed 80)
+  [SOUND] single_bark_2
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_left x3 (speed 90)
+  [ACTION] forward x2 (speed 70)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_right x3 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [ACTION] wag_tail x3 (speed 50)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_left x3 (speed 90)
+  [LED] bark / red
+  [ACTION] backward x2 (speed 90)
+  [ACTION] turn_left x3 (speed 90)
+  [LED] breath / yellow
+  [ACTION] turn_right x2 (speed 80)
+  [SOUND] single_bark_2
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [ACTION] pant x2 (speed 50)
+  [HEAD] [[38, 0, 17]]
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [ACTION] pant x2 (speed 50)
+  [HEAD] [[13, 0, 3]]
+  [ACTION] forward x2 (speed 70)
+  [LED] breath / yellow
+  [ACTION] turn_right x2 (speed 80)
+  [SOUND] single_bark_2
+  [LED] boom / pink
+  [SOUND] single_bark_1
+  [ACTION] wag_tail x5 (speed 90)
+  [ACTION] lie x1 (speed 60)
+[SIM] Robot shut down

@@ -1,0 +1,4 @@
+# The SunFounder `pidog` library is NOT on PyPI. Install it on the Raspberry Pi from source:
+#   git clone https://github.com/sunfounder/pidog.git
+#   cd pidog && sudo python3 setup.py install
+# Simulation mode (--simulate) needs no extra packages: only the Python standard library.
