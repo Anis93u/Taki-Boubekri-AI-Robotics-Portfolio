@@ -2,7 +2,7 @@
 
 Applied AI & Robotics student building intelligent robots, from Python code on a Raspberry Pi to a robot dog that senses and reacts.
 
-**Contact:** [GitHub](https://github.com/Anis93u) | [LinkedIn](https://www.linkedin.com/in/taki-boubekri-b35953310/) | Email: _add your email_
+**Contact:** [GitHub](https://github.com/Anis93u) | [LinkedIn](https://www.linkedin.com/in/taki-boubekri-b35953310/) | 
 
 ## Skills & Technologies
 Python, Raspberry Pi, Linux, sensors & robotics, Git/GitHub
